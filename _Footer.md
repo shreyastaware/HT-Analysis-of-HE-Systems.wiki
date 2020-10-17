@@ -1,2 +1,2 @@
-## ## **## Shreyas Taware**
-## ## **## IIT PATNA**
+**Shreyas Taware**
+**IIT PATNA**
